@@ -7,47 +7,64 @@ Hi, I am Prabal, a **Systems and Blockchain Engineer** building p2p protocols, B
 ### Open Source, Engineering and Programs
 
 - Contributor to **[stable-channels](https://github.com/toneloc/stable-channels)** ([Summer of Bitcoin 2026](https://www.summerofbitcoin.org/)), building peer-to-peer synthetic dollar channels on the Lightning Network with Rust and LDK
-- Creator of **[SortVision](https://github.com/alienx5499/SortVision)**, a real-time sorting algorithm visualizer with **240+ GitHub stars**
+- Built **[SortVision](https://github.com/alienx5499/SortVision)**, where you watch 8 sorting algorithms run step by step and see every comparison and swap counted. **245+ GitHub stars**
 - Contributor to **[drand](https://github.com/drand/drand)** and **[tlock](https://github.com/drand/tlock)**, implementing practical timelock encryption and verifiable threshold randomness in Go
 - Graduate of **Ackee Blockchain** (School of Solana), **Turbin3** (Builders Cohort), and **Rektoff** security tracks
 
 <div align="center">
 
-### Fellowships and Programs
+### Fellowships, Grants and Hackathon Wins
 
 <table width="100%" cellpadding="0" cellspacing="0">
 <tr>
 
-<td align="center" width="25%" valign="top">
+<td align="center" width="33%" valign="top">
 <a href="https://www.summerofbitcoin.org/">
-  <img src="https://img.shields.io/badge/SUMMER_OF_BITCOIN-F7931A?style=for-the-badge&logo=bitcoin&logoColor=FFFFFF" height="22" alt="Summer of Bitcoin" />
+  <img src="assets/badges/summer-of-bitcoin.svg" height="22" alt="Summer of Bitcoin" />
 </a><br>
 <b>Summer of Bitcoin '26</b><br>
-<sub>Stable Channels</sub>
+<sub><a href="https://github.com/toneloc/stable-channels">Stable Channels</a></sub>
 </td>
 
-<td align="center" width="25%" valign="top">
-<a href="https://ackeeblockchain.com/">
-  <img src="https://img.shields.io/badge/ACKEE-0052FF?style=for-the-badge&logoColor=FFFFFF" height="22" alt="Ackee Blockchain" />
+<td align="center" width="33%" valign="top">
+<a href="https://ethglobal.com/events/agenticmarkets">
+  <img src="assets/badges/ethglobal.svg" height="22" alt="ETHGlobal" />
 </a><br>
-<b>Ackee Blockchain</b><br>
-<sub>School of Solana</sub>
+<b>ETHGlobal Agentic Markets</b><br>
+<sub><a href="https://github.com/alienx5499/Epitropos">Epitropos</a>: Hedera 2nd, Tachi 3rd</sub>
 </td>
 
-<td align="center" width="25%" valign="top">
-<a href="https://turbin3.com/">
-  <img src="https://img.shields.io/badge/TURBIN3-14F195?style=for-the-badge&logo=solana&logoColor=000000" height="22" alt="Turbin3" />
-</a><br>
-<b>Turbin3</b><br>
-<sub>Builders Cohort</sub>
+<td align="center" width="33%" valign="top">
+<a href="https://www.mlh.com/"><img src="assets/badges/mlh.svg" height="22" alt="Major League Hacking" /></a>&nbsp;<a href="https://solana.org/"><img src="assets/badges/solana.svg" height="22" alt="Solana Foundation" /></a><br>
+<b>MLH x Solana Foundation</b><br>
+<sub>Solana Microgrant</sub>
 </td>
 
-<td align="center" width="25%" valign="top">
-<a href="https://rektoff.xyz/">
-  <img src="https://img.shields.io/badge/REKTOFF-000000?style=for-the-badge&logoColor=FFFFFF" height="22" alt="Rektoff" />
+</tr>
+<tr>
+
+<td align="center" width="33%" valign="top">
+<a href="https://paypalaihackathon.devpost.com/">
+  <img src="https://img.shields.io/badge/PAYPAL-003087?style=for-the-badge&logo=paypal&logoColor=FFFFFF" height="22" alt="PayPal" />
 </a><br>
-<b>Rektoff</b><br>
-<sub>Security Track</sub>
+<b>PayPal AI Hackathon</b><br>
+<sub><a href="https://github.com/alienx5499/Entole">Entole</a>: Best Use of Render, 2nd</sub>
+</td>
+
+<td align="center" width="33%" valign="top">
+<a href="https://www.dev3pack.xyz/">
+  <img src="assets/badges/dev3pack.svg" height="22" alt="Dev3pack" />
+</a><br>
+<b>Dev3pack Global Hackathon</b><br>
+<sub><a href="https://siope.vercel.app">Siope</a>: Firecrawl 1st, Pollar 2nd</sub>
+</td>
+
+<td align="center" width="33%" valign="top">
+<a href="https://unfold2024.devfolio.co/">
+  <img src="assets/badges/unfold.svg" height="22" alt="Unfold 2024" />
+</a><br>
+<b>Unfold '24</b><br>
+<sub>Rabble Runner-Up</sub>
 </td>
 
 </tr>
