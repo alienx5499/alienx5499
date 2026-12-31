@@ -61,7 +61,7 @@ Hi, I am Prabal, a **Systems and Blockchain Engineer** building p2p protocols, B
 
 <td align="center" width="33%" valign="top">
 <a href="https://unfold2024.devfolio.co/">
-  <img src="https://raw.githubusercontent.com/alienx5499/alienx5499/main/assets/badges/unfold.svg" width="80.15" height="22" alt="Unfold 2024" />
+  <img src="https://raw.githubusercontent.com/alienx5499/alienx5499/main/assets/badges/unfold.svg" width="66.59" height="22" alt="Unfold 24, powered by CoinDCX" />
 </a><br>
 <b>Unfold '24</b><br>
 <sub>Rabble Runner-Up</sub>
